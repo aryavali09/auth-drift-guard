@@ -1,0 +1,6 @@
+Received: from mail.evil-relay.net (unknown [198.51.100.77])
+From: "Shopify Payouts" <payouts@shopify.com>
+Reply-To: finance-update@wire-settlements.example
+Return-Path: <bounce@wire-settlements.example>
+Authentication-Results: mx.example.com; spf=fail smtp.mailfrom=wire-settlements.example; dkim=none; dmarc=fail header.from=shopify.com
+Subject: Action required: update bank routing before Friday
